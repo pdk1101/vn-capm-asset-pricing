@@ -1,0 +1,7 @@
+parameter,symbol,value,unit,source,as_of_date,notes
+Vietnam 10Y Government Bond Yield,Rf,0.0285,annual_decimal,HNX Bond Market / SBV,2026-12-01,Primary VND risk-free benchmark (verify latest HNX auction yield)
+Mature Market ERP,ERP_mature,0.0433,annual_decimal,Aswath Damodaran (NYU Stern),2026-01-01,Base mature market equity risk premium
+Vietnam Country Risk Premium,CRP_vn,0.0365,annual_decimal,Aswath Damodaran (NYU Stern),2026-01-01,Sovereign/equity spread for Vietnam
+Implied Vietnam Total ERP,ERP_total,0.0798,annual_decimal,Damodaran Implied Method (ERP_mature + CRP_vn),2026-01-01,Used when computing E(Rm) = Rf + ERP_total
+Primary Market Proxy,VNINDEX,0.1083,annual_decimal,HOSE (hsx.vn),2026-12-01,Broad HOSE value-weighted index benchmark
+Secondary Market Proxy,VN30,0.1060,annual_decimal,HOSE (hsx.vn),2026-12-01,Free-float large-cap robustness benchmark

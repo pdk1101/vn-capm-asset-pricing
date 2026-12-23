@@ -1,0 +1,23 @@
+{
+  "benchmark_primary": "VNINDEX",
+  "benchmark_secondary": "VN30",
+  "default_tickers": [
+    "FPT",
+    "TCB",
+    "VCB",
+    "HPG",
+    "MWG",
+    "VNM",
+    "VHM",
+    "KDH"
+  ],
+  "risk_free_rate": 0.0285,
+  "erp_total": 0.0798,
+  "expected_market_return": 0.1083,
+  "return_frequency": "weekly",
+  "periods_per_year": 52,
+  "return_method": "simple",
+  "use_blume_adjustment": true,
+  "max_single_asset_weight": 0.4,
+  "allow_short_selling": false
+}
