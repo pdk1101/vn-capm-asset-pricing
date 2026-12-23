@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project exclusions
+.venv/
+data/raw/*
+!data/raw/.gitkeep
+.streamlit/secrets.toml
+.env
+
